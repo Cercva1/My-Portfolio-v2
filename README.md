@@ -1,3 +1,5 @@
+> **This is my old portfolio.** The new one is live at **[cercva1.github.io](https://cercva1.github.io)** ([source](https://github.com/Cercva1/Cercva1.github.io)).
+
 # Giorgi Tsertsvadze — Portfolio
 
 Personal portfolio website built with pure HTML, CSS, and JavaScript. 
@@ -27,4 +29,4 @@ Cyberpunk/dark-tech aesthetic with advanced canvas animations.
 `HTML` `CSS` `JavaScript` `EmailJS` `Netlify` `GitHub`
 
 ## Live Site
-[View Portfolio →](https://your-netlify-url.netlify.app)
+[View Portfolio →](https://myportfolioversiontwo.netlify.app)
